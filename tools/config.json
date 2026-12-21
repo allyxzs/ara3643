@@ -1,0 +1,33 @@
+{
+ "n": 3643,
+ "name": "Deserts & Dunes Elevation & Effort Estimator",
+ "function": "estimates effort for desert crossings with a Naismith-style model: time, climb per km, effort score and energy",
+ "palette": "#fbbf24",
+ "layout": "grid",
+ "port": 36430,
+ "defaults": [
+  40.0,
+  350.0,
+  280,
+  8.0
+ ],
+ "result": [
+  8.74,
+  8.75,
+  48.3,
+  3129.5
+ ],
+ "inputs": [
+  "Distance (km, your number)",
+  "Total ascent (m)",
+  "Total descent (m)",
+  "Pack / load (kg)"
+ ],
+ "outputs": [
+  "Naismith-style time (hours)",
+  "Climb per km (m/km)",
+  "Effort score",
+  "Energy estimate (kcal)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M8 88 #fbbf2438 48 74 44 112 78 L112 104 H8Z\" fill=\"#fbbf24\"/><path d=\"M22 84 #fbbf2448 56 76 54 100 76\" fill=\"none\" stroke=\"#0b0f14\" stroke-width=\"5\" opacity=\".45\"/><circle cx=\"92\" cy=\"26\" r=\"12\" fill=\"#fbbf24\" opacity=\".75\"/></svg>"
+}
