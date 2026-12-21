@@ -1,0 +1,10 @@
+name: ara3643
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Deserts & Dunes Elevation & Effort Estimator — estimates effort for desert crossings with a Naismith-style model: time, climb per km, effort score and energy (ARA 3643, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3643:
+    main: src/main.cr
